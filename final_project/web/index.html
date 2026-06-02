@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Recuperación de Información</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+    h1 { text-align: center; }
+    .search-box { display: flex; justify-content: center; margin-bottom: 20px; }
+    #query { width: 60%; padding: 10px; font-size: 16px; }
+    #search-btn { padding: 10px 20px; font-size: 16px; margin-left: 10px; }
+    .result-item { background: #fff; margin-bottom: 10px; padding: 10px; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+    .status { border-left: 5px solid #1565c0; }
+    .web { border-left: 5px solid #2e7d32; }
+    .answer { margin-top: 30px; padding: 15px; background: #e0f7fa; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Sistema de Recuperación de Información</h1>
+  <div class="search-box">
+    <input type="text" id="query" placeholder="Introduce tu consulta..." />
+    <button id="search-btn">Buscar</button>
+  </div>
+  <div id="results"></div>
+  <div id="answer" class="answer" style="display:none;"></div>
+
+  <script>
+    async function search() {
+      const query = document.getElementById('query').value.trim();
+      if (!query) return alert('Escribe una consulta.');
+      const resultsDiv = document.getElementById('results');
+      resultsDiv.innerHTML = '<div class="result-item">Buscando...</div>';
+      try {
+        const res = await fetch(`/search?q=${encodeURIComponent(query)}&top=8`);
+        const data = await res.json();
+        resultsDiv.innerHTML = '';
+
+        const status = document.createElement('div');
+        status.className = 'result-item status';
+        status.innerHTML = data.web_activated
+          ? `<strong>Búsqueda web activada</strong><br>${data.reason}<br>Consulta enviada a RSS: ${data.expanded_query}`
+          : `<strong>Búsqueda local</strong><br>${data.reason}`;
+        resultsDiv.appendChild(status);
+
+        data.results.forEach((item, index) => {
+          const div = document.createElement('div');
+          div.className = 'result-item ' + (item.origin === 'web' || item.origin === 'fallback' ? 'web' : '');
+          div.innerHTML = `
+            <strong>${index + 1}. ${item.title}</strong><br>
+            Score: ${Number(item.score).toFixed(3)}<br>
+            Fuente: ${item.source || 'local'} | Origen: ${item.origin || 'local'}<br>
+            ID: ${item.id}
+          `;
+          resultsDiv.appendChild(div);
+        });
+
+        const answerDiv = document.getElementById('answer');
+        answerDiv.style.display = 'block';
+        answerDiv.textContent = data.answer || '';
+      } catch (e) {
+        resultsDiv.innerHTML = '<div class="result-item">Error al consultar el servidor.</div>';
+        console.error(e);
+      }
+    }
+    document.getElementById('search-btn').addEventListener('click', search);
+    document.getElementById('query').addEventListener('keydown', e => { if (e.key === 'Enter') search(); });
+  </script>
+</body>
+</html>

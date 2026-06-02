@@ -1,0 +1,273 @@
+[
+  {
+    "id": "https://www.iana.org/domains/reserved",
+    "title": "IANA-managed Reserved Domains",
+    "content": "Certain domains are set aside, and nominally registered to “IANA”, for specific\n\t\tpolicy or technical purposes.\nAs described in RFC 2606 and RFC 6761 ,\n\ta number of domains such as example.com and example.org are maintained for documentation purposes. These domains may be used as illustrative\n\texamples in documents without prior coordination with us. They are \n\tnot available for registration or transfer.\nThese domains were temporarily delegated by IANA for the IDN Evaluation being conducted by ICANN .\nWe act as both the registrant and registrar for a select number of domains\n\t\twhich have been reserved under policy grounds. These exclusions are\n\t\ttypically indicated in either technical standards (RFC documents),\n\t\tor contractual limitations .\nDomains which are described as registered to IANA or ICANN on policy\n\t\tgrounds are not available for registration or transfer, with the exception\n\t\tof country-name .info domains. These domains are available for release\n\t\tby the ICANN Governmental Advisory Committee Secretariat.\nThere is additionally a Special-Use Domain Names registry documenting special-use domains designated by technical standards. For further information, see Special-Use Domain Names (RFC 6761).\nThe IANA functions coordinate the Internet’s globally unique identifiers, and\n                are provided by Public Technical Identifiers , an affiliate of ICANN ."
+  },
+  {
+    "id": "https://www.iana.org/help/example-domains",
+    "title": "Example Domains",
+    "content": "As described in RFC 2606 and RFC 6761 , a\nnumber of domains such as example.com and example.org are maintained\nfor documentation purposes. These domains may be used as illustrative\nexamples in documents without prior coordination with us. They are not\navailable for registration or transfer.\nWe provide a web service on the example domain hosts to provide basic\ninformation on the purpose of the domain. These web services are\nprovided as best effort, but are not designed to support production\napplications. While incidental traffic for incorrectly configured\napplications is expected, please do not design applications that require\nthe example domains to have operating HTTP service.\nThe IANA functions coordinate the Internet’s globally unique identifiers, and\n                are provided by Public Technical Identifiers , an affiliate of ICANN ."
+  },
+  {
+    "id": "https://httpbin.org/html",
+    "title": "https://httpbin.org/html",
+    "content": "Availing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for Ahab's leg, but still retained it on deck, fast lashed to ringbolts by the foremast; being now almost incessantly invoked by the headsmen, and harpooneers, and bowsmen to do some little job for them; altering, or repairing, or new shaping their various weapons and boat furniture. Often he would be surrounded by an eager circle, all waiting to be served; holding boat-spades, pike-heads, harpoons, and lances, and jealously watching his every sooty movement, as he toiled. Nevertheless, this old man's was a patient hammer wielded by a patient arm. No murmur, no impatience, no petulance did come from him. Silent, slow, and solemn; bowing over still further his chronically broken back, he toiled away, as if toil were life itself, and the heavy beating of his hammer the heavy beating of his heart. And so it was.—Most miserable! A peculiar walk in this old man, a certain slight but painful appearing yawing in his gait, had at an early period of the voyage excited the curiosity of the mariners. And to the importunity of their persisted questionings he had finally given in; and so it came to pass that every one now knew the shameful story of his wretched fate. Belated, and not innocently, one bitter winter's midnight, on the road running between two country towns, the blacksmith half-stupidly felt the deadly numbness stealing over him, and sought refuge in a leaning, dilapidated barn. The issue was, the loss of the extremities of both feet. Out of this revelation, part by part, at last came out the four acts of the gladness, and the one long, and as yet uncatastrophied fifth act of the grief of his life's drama. He was an old man, who, at the age of nearly sixty, had postponedly encountered that thing in sorrow's technicals called ruin. He had been an artisan of famed excellence, and with plenty to do; owned a house and garden; embraced a youthful, daughter-like, loving wife, and three blithe, ruddy children; every Sunday went to a cheerful-looking church, planted in a grove. But one night, under cover of darkness, and further concealed in a most cunning disguisement, a desperate burglar slid into his happy home, and robbed them all of everything. And darker yet to tell, the blacksmith himself did ignorantly conduct this burglar into his family's heart. It was the Bottle Conjuror! Upon the opening of that fatal cork, forth flew the fiend, and shrivelled up his home. Now, for prudent, most wise, and economic reasons, the blacksmith's shop was in the basement of his dwelling, but with a separate entrance to it; so that always had the young and loving healthy wife listened with no unhappy nervousness, but with vigorous pleasure, to the stout ringing of her young-armed old husband's hammer; whose reverberations, muffled by passing through the floors and walls, came up to her, not unsweetly, in her nursery; and so, to stout Labor's iron lullaby, the blacksmith's infants were rocked to slumber. Oh, woe on woe! Oh, Death, why canst thou not sometimes be timely? Hadst thou taken this old blacksmith to thyself ere his full ruin came upon him, then had the young widow had a delicious grief, and her orphans a truly venerable, legendary sire to dream of in their after years; and all of them a care-killing competency."
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXM3ZE40S1BoWUp6bTE1X3ZOOHZGb3ZaM0Z4SDZvci1NdWhXdmpPcnBHeDB2dW0tS3RRQndOZ1JXeGlYODRROTRWT05MaTVpem5qRXl4dkE3UldXeHJwVDhpMWNLVEY2ZURQem1Xam5fOTFPVExKVXkyMnRVWGVVQmpXV3NUdnJweE9vSjBuc1ZRYzZMTk5seGNUNFBpWUdBS3VLMnFCQXdZcG9BR3A5bHhtSG5NNmtuTVZVQ0JYRWpBUknSAcgBQVVfeXFMTlV4RFlFME1BdjFRRGxOT3RUNE05NnhWZEhfZmVBX1B4WTBEZEZKRTIwbU1fUkxuSllqMGdBTTdUYlNZbUxiNXVPY3hJendBSEhzTTh6Vnd0aWhuNDVHMHRfRl9zaGNWN05XejRwck9TaF9GRWd3SXpiWlJsREVIUnAxTDR5d3NGazdvVXhmQTFYaVBuVTZzTmYzUUJyUzc4S1RfQjMwWDNDN2VSTG5oa21palphdlUyS1BIMlBxS0J4YXVYRWtNQ2c?oc=5",
+    "title": "¿La inauguración del Mundial de Futbol será día de descanso obligatorio? - El Economista",
+    "content": "¿La inauguración del Mundial de Futbol será día de descanso obligatorio? El Economista",
+    "date": "Mon, 01 Jun 2026 14:05:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSl9WNi1SVmN1d1pMR1o4bWd0T3BObzd1S3dtM3RaZXcwZ3E0NW9KRTJhaUxVd0htUUlRQkpWTzZFNVdpWm00WnZRTWlpM2g4OHZzR1JUWnc2aERzdWF3ZTcyWWZ5cVZwU2l3Q1pHbkJGcVU2RGIydk9sODNuOENSb3BhMzVyVThqTmdrT1U5aEFTb1pJdXcya2t3UkRETlZVTk04Z0o0RndsbmhoTnJPalRwbnZjdzhDREk0OS1jZ2tCblNZNTU1MVVyNXlkckdlMjlDam9DRkVBZm9fNE5kZFRqMHQ3WXhHdUJmMjNxNzlfbkstSnh5S19xamVrNFV0REcyVWFDOA?oc=5",
+    "title": "Las lágrimas del padre de Mateo Chávez al ver que su hijo cumplirá el sueño que él no pudo: jugar con México un Mundial de futbol - Yahoo",
+    "content": "Las lágrimas del padre de Mateo Chávez al ver que su hijo cumplirá el sueño que él no pudo: jugar con México un Mundial de futbol Yahoo",
+    "date": "Mon, 01 Jun 2026 21:34:40 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVZaUUI5Q1UwXzN5Y3F2MThMWFZ2dlN3RjJBUDNTT0NjRHBkUjF4VnZ1aEFsalIwd2ZjalR0SjBHZkJOUkRzeExIVEpuOE5xYVBmOGlSLUhmYnA5OWVaUy1aYWZzMzEtcTVKQ3k1WHo4QkdvS011Skp1VWtnUl9BSmE4ekphMmhoTV93LURPaG9aTXVxR0RxeGNfdjY4WG1sYW55VUVn?oc=5",
+    "title": "La Copa Mundial de futbol en cifras: te compartimos algunos de los números más curiosos de este torneo - Univision",
+    "content": "La Copa Mundial de futbol en cifras: te compartimos algunos de los números más curiosos de este torneo Univision",
+    "date": "Mon, 01 Jun 2026 12:25:26 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1prWko4eEx2Nk5JRjM3OXdCQmhablhQbUJLQTB0RWV4YmtDNE5QSm01UXlLVnYwRVdfQzVfRFVyRjUxZ0Q1NVFVb3hHOXR4NVJRUUtIVmpNWlBoQ3BSeDMyM0N1OVYxZ0k4blNFbEUzdDhVNGU0OWkwZHJCcVJjRHBhUzVWRXJ0YzM5dXd3?oc=5",
+    "title": "Mundial 2026 en directo | Última hora de España, convocatorias, noticias y partidos amistosos en vivo hoy - MARCA",
+    "content": "Mundial 2026 en directo | Última hora de España, convocatorias, noticias y partidos amistosos en vivo hoy MARCA",
+    "date": "Mon, 01 Jun 2026 20:45:33 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeVNKalQ3eGRENzY1VkZVSDBiVTFtV0Exc0N5NHYwdDJQbERJWGdzcmpHSTlCakNDc1BLbnZqN1FnNUlNbGJVbm5IWlhFN2lYWGJvT1YxYUlDTkcwSU5jSlhfRWM4Wi1fUE1WaHJ1dVJ6eFFRTnNFQ3hRdVBBc1BRYlR3V25DbUs5RjJhcnhNM21KT1o5cnMxMVFqTHAxVGEtcmpUeXM4RHlMRGJKNVA4RzVQWmRhYk1YRzNPcFNoTQ?oc=5",
+    "title": "Cómo Kansas City convenció a Argentina e Inglaterra de instalarse ahí durante el Mundial 2026 - Sports Illustrated",
+    "content": "Cómo Kansas City convenció a Argentina e Inglaterra de instalarse ahí durante el Mundial 2026 Sports Illustrated",
+    "date": "Tue, 02 Jun 2026 01:46:09 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFY1a1RRSTY4QmdnaFFDV3BDWERJNURaVV9GSU1EN21MV3FDQ3M4bXpQcTQyN1BRTGZJdFFEQlNHdmd6QkVUSjlPU2pKaG90UmEtRnZlRnM1b1ktZFZxWXh1bHRDckFQM18waUI3WUNXanJRckpWTTdQQ20ycWx1VHRwcWxOSjllcGZTTGNWdGxRaThSRTFOUzh3aDBSYlViZG94WGZZR2VBUzFsVXJ2VThBbWpUcG1tYUlJdQ?oc=5",
+    "title": "Las ausencias en la lista de México para el Mundial 2026 - ESPN Deportes",
+    "content": "Las ausencias en la lista de México para el Mundial 2026 ESPN Deportes",
+    "date": "Mon, 01 Jun 2026 02:39:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDFMREpEdmR3SW03OElmbDhTcXlEYzVBbEZEaFJLM2RVQWpNWktOenZ3a3RIczdXVWtfcE1nM2VnMmtFbHZ0SkdCWmhGMnk0NDA5eVNmbkg5aHViZVpFQmJsMlpJQ1ZpY1RCamN2cFEzbHBkOUM2OGJGNnhhTW03bENCRWxXdVFVTTk0eDVDRGtTbjlBYlhyS210anZRVkdRcmZEZW9R?oc=5",
+    "title": "Ofertas “por tiempo limitado” y vendedores insistentes: así buscan defraudar con boletos y productos falsos para el Mundial - CNN en Español",
+    "content": "Ofertas “por tiempo limitado” y vendedores insistentes: así buscan defraudar con boletos y productos falsos para el Mundial CNN en Español",
+    "date": "Mon, 01 Jun 2026 14:30:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JQ1hvUlpJWmI0RHVTSDVKOVJtdUVXbGhlUWt3ZEpqelRHZW1EbnNVc3JGeUlwOTl6NHNWXzRKSVBxUVprN3JBQ3VsVURBeDJNdmc?oc=5",
+    "title": "Mundial 2026 - CiberCuba",
+    "content": "Mundial 2026 CiberCuba",
+    "date": "Mon, 01 Jun 2026 15:36:34 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcmE4TmNnejJUY2E3Z3RJdnhmdzFrbFNpc01nelM2U0NobDRxcTlESVVoQzF2T1JUWDZ0NWE1SGxhYWtwVnF4eEdiZy15M29uX3RBMTJEUElxZUFFbHBuTUlxWlFBR0lwTlY5Q211d2dTRmRRWXdFdFltdEx2NjcxcW1hUHBwOHh5LXVmWk1WdENZQWYzeTNCbVFWZFU4dUZENms4amlpMEZkel9tTjgzWGM1alJuZDM5UDdvdlRnekxuQ0lZd01PR0hseFNVV3RqSnJhbDUzZ2RhVWZZVnVYT2ZuOWw1Zw?oc=5",
+    "title": "⏳🏆 ¡Faltan solo 10 días para que comience la Copa Mundial de la FIFA 2026! En el equipo de Telemundo Atlanta ya tenemos nuestros favoritos para levantar el trofeo, pero queremos saber los tuyos. 👀⚽️ - facebook.com",
+    "content": "⏳🏆 ¡Faltan solo 10 días para que comience la Copa Mundial de la FIFA 2026! En el equipo de Telemundo Atlanta ya tenemos nuestros favoritos para levantar el trofeo, pero queremos saber los tuyos. 👀⚽️ facebook.com",
+    "date": "Mon, 01 Jun 2026 21:09:34 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcktDVGJOSm9LUGROdWRrOWZWVDB3LTF1dmZiSVNGRUFNaDNLdnQwR2FDM2g0MEpMZ0t1bkl0Rm82M2Mxam1TQ2hiS1E1UURWZFo3eE5PUFR1QXZ0bmhKMmotNzd5clVnY3lJa1d5SEFnNmVZZGZtdXVVRnVfTlJzTk1vNkh4ekY5eWNhalE5QTExNzZ2bXNVSTlxOTM1M2xqN0V6Zl90SGJTdGcwd21tNjV4aE83X0c4VnRyMkE4bktPQQ?oc=5",
+    "title": "Mundial 2026: Sedes, historia y todo lo que debes saber - ESPN Deportes",
+    "content": "Mundial 2026: Sedes, historia y todo lo que debes saber ESPN Deportes",
+    "date": "Sun, 31 May 2026 04:25:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkE4a2dRbV9FVGpXc3B4YXFGQjVzNTBvSzJxdTZSTW8wNTgwS1BTVlNXMk9ETlVzYlBFVmExMm94WjlLM3JCWnE4NDJQdnpmUERwei1MRWZidEV4R1FQVWhxLU4zejlfZmphdkswVFNZZEtXME9BaHotTjNULUVLWlhaMkJFSU1GLUZRNTU2UGlCd3FidTVJcHJCZW9TZWJPdWw4S2Q5RUpMcjU4?oc=5",
+    "title": "Argentina juega dos partidos en Dallas en el Mundial 2026: Fechas y rivales - Dallas News",
+    "content": "Argentina juega dos partidos en Dallas en el Mundial 2026: Fechas y rivales Dallas News",
+    "date": "Mon, 01 Jun 2026 23:33:12 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQWNCOFNLS1lMVGg2MUJNTEVIUjRBSW15OVNHWFR5c3pJX3psa0Y4cXpnZmNDNzBXZEhJUk10Z3lZcE5FVm1UeU1Ra0dXTllFWGhvVkhvXzRNdlB0b1ZTWkZIdFYxX2JPSk1jaER5Um1lN2hXUHphdWpiZi14dGpMS3dNMm42YWk0VmFrY3NtSDFRd2d0QXBMRC1fbllzMHZhQ3FqV0F1dHJjbS1aWmxBNjRfaXNibkRaSDNQT2NB?oc=5",
+    "title": "Cristian Volpato, convocado por Australia al Mundial días tras cambiar de selección - Boston Herald",
+    "content": "Cristian Volpato, convocado por Australia al Mundial días tras cambiar de selección Boston Herald",
+    "date": "Mon, 01 Jun 2026 21:37:39 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQei1JWjQ2RDNsbjl0Yy1yWnptcU4xSjJqWlJJMllQUHZGcXQzY2lDYWVpNzZlMm1PMm5CSTBhX2FwZ3FsS1I3bng5ZU00bHFORXRScW9BNi1xR1I2RXJwVk5BZUJUQ1VBRWZESXp6RHBENXBUeGxtd19jUllMNzd4SXU3UU1yQUNOUHphLWpzZEFWMzJrT1Q5bzNtVkl4SnFxRTd2Q1o4alJ2NU9OcXpXTnFiX3NyQzJhWHRhekp3T3AxSmNxT1RxcW5iNmtKWEhfYkpoUVhwc0xBeGhuaHhCVWdaRGxuTkMxdmNVamdndnlEV2MyR2Iw?oc=5",
+    "title": "Contra la \"maldición\" del máximo favorito: cómo España puede cumplir los pronósticos en el Mundial 2026 - ESPN Deportes",
+    "content": "Contra la \"maldición\" del máximo favorito: cómo España puede cumplir los pronósticos en el Mundial 2026 ESPN Deportes",
+    "date": "Mon, 01 Jun 2026 20:33:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkFleWxFNFc2RzNYZEU0djRyUTF5dFgzSG5UbGlqTy1QR2c0U190WE0xb0Uyd256dHdvOXh2N0tmdmdYV1JrXzNZMFYtR0lIc2NrelVwWllFRl95c2NTRUJ2dmQyNDdtcXlZdTI2VS1TYS1hckI4QzFDX3phdXVKd1hJOExZYU5LZ1JmLUF0RzJvNFRQOVRpR292Ymg3dlhHMmVGNVN6M01Fd0k?oc=5",
+    "title": "Dallas recibirá estos partidos del Mundial 2026: fechas y horarios confirmados - Dallas News",
+    "content": "Dallas recibirá estos partidos del Mundial 2026: fechas y horarios confirmados Dallas News",
+    "date": "Mon, 01 Jun 2026 23:14:19 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa05nSU8yYm1SYnBVYU0tTE9PQ25WQTJKbDdKR254c1l1enU2YnJkcmtid0pZcHFwUTNUZlcwbWVjYzBhVWdWbkVnWXNrU0ZVdHdFZmFPQU5BZlN0ZXFQY1NqZjZmRUtnanhkRjNQN1hxaXZhTmZVTV9sM0l0YUJ5cjhYRlNDVkZkNWNUUmo1SWltN0ptRXo2OHc2U19HZHk5WTFzQXJDUQ?oc=5",
+    "title": "Ghana revela a sus estrellas para el Mundial 2026 - TUDN",
+    "content": "Ghana revela a sus estrellas para el Mundial 2026 TUDN",
+    "date": "Tue, 02 Jun 2026 00:08:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTlMQkxNUV9FZ202dGU3WEpUNnZqTmxZTUhFbml0LXBGczlhVDZaekwza1N1U3d2ekNQc1N5TTRRVGg0SlFFTk5NY1FON2JZU3pVb0ZwczRSVm02SG80cno2Qlk0bTJWYXN5cldqOUk4YmJzZktib0FNQnBBVHVvYjdjY05xWVVVQ1Q5SG1xYm56dHBfbndQSU40Z0FWS3l1b1BadzV2Nl9IQXZRWkVSWUs2OHRCZVVSQzRyQXBuUQ?oc=5",
+    "title": "El nuevo rol de Cristiano Ronaldo en Portugal para ¿su último Mundial? - ESPN Deportes",
+    "content": "El nuevo rol de Cristiano Ronaldo en Portugal para ¿su último Mundial? ESPN Deportes",
+    "date": "Tue, 02 Jun 2026 01:39:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcllYaEp3bEtZUGFzLVJSUDROTmhjTnhpaFlRSy1iSmJ2T0VyZTJZWVoyS0ZkRlFoZDFnaXdxZXpKeXlMU2UtUXZmZHlzZ2xVV0N6V2xMRTE3SEJSR1p2ZkZKTUVEenZjOXBnSHZrN3VfbkNSdG93dWhKQ0VyNElGUUcwZDlfYXZIeGprZkZtSVcxX1hKd0xVWUFCNERweWVKb1pyMmpveWlkTWQ0UUM2SmdnMTlfT1RHVGktazZhR0M?oc=5",
+    "title": "Los detalles de cómo prepara Leo Messi su vuelta a Barcelona: un homenaje, casa nueva y un megaproyecto - Vanitatis",
+    "content": "Los detalles de cómo prepara Leo Messi su vuelta a Barcelona: un homenaje, casa nueva y un megaproyecto Vanitatis",
+    "date": "Tue, 02 Jun 2026 03:00:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnkwYjNfNHlnSXFWYnRDR0k2cTkwOXo5THJ3ZzFIcW5KVWdFd3k4YVprQy0wcHhZeGtEYUZYa2dEbmNjS05JSXBXUVZJNFNqZzFDRnJsbGFib040Yk9yMnNFX3RLMjVBdUEtMmpXbWtxYWtXX0FPVURwSnB6Nmw5Nkdn0gGHAUFVX3lxTFBYSWZmVnNON1Q4Z2dmNTdQRElYYkZNX0t2YURXZklCLXpzYW9Tb1BDTU5oV1FVQ1puMWJiMDNTWjBzcXEzazNrS2lOcmpsMDZXOEVZQ1h0djhCSUo2UWRaQk82N0N2X3JvUHhIOUhsejV2bTQ5RkpLc3A5bTY0UkItMndKbndDSQ?oc=5",
+    "title": "Leo Messi llega al Mundial 2026 con un récord que ni Cristiano Ronaldo pudo alcanzar - MARCA Usa",
+    "content": "Leo Messi llega al Mundial 2026 con un récord que ni Cristiano Ronaldo pudo alcanzar MARCA Usa",
+    "date": "Mon, 01 Jun 2026 16:58:40 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0lNWHBiT2E5eGxoYXlDWjVWY2lhd09NSm9EM0VJMGpNemhvQ0kxNm9fUHZwY3hCNlRpaWh5dVZmOGdkS0JDelltd0FzMDNBbWg1UHl0Tk41ZE00M0hCMTNMLVZIN1UtUTd3S0doeTBFYTQzY3ZCbkJqTjdRby1HWGdNdXI0TGh1NDRxSUUtTjFkZmVuV0ZUeHF4THM4c3hoRENhSC1NbkgxQUdPWUhtbGpWd9IBwAFBVV95cUxNYm1sUm1zdXhCSlJZZlVJUUZBNUlTQnRJT3ZCYzA5SUFtZC1iUkhkRktMMF9GVS03X19HZ1JrdUdSY2pjVm5xbXgyMllsdDhLZlhYZEI4U1FLZ24xYzBIQ19YbklDQ3BvRnFJbUhCTGpXM1gzQzVvWWpDdTk3bVVydXhhaFBRQnI3a09vV1drVFBvSU1oRWo3Y21HTGR2NGNLcVVIdC1MYXdyUUt3ckxQYjBOV1dSMkZZVVJuMWhIcVc?oc=5",
+    "title": "Marquinhos amenaza el reinado de Leo Messi - Mundo Deportivo",
+    "content": "Marquinhos amenaza el reinado de Leo Messi Mundo Deportivo",
+    "date": "Sun, 31 May 2026 15:21:13 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnF5WjJhbXdxakdYd1RTakNYT2tiOXNRLW1LVTZkVHBDXzVCMExEOWFGc2dOTS05QWNIcGRiellHenp1MDZnUGc2a3FxVkV5dVZ5MksxMFBkdjJlQmlOeFZTSHhwanBsdVdLWWlaeTRLS2c3dWRZbVZEV2hLSXBzSTVYZzdMZWg2MEZIdE5B0gGTAUFVX3lxTE9OVkxzRXlyMzkwYWdaX0o1cEg3OFNZWE5WOTdQUmpJbXpMaEJTSDhOd0lXZXJuYUpFcVpCdUtRcDU4TGVlU05ta3otaC1yLUhwdDZpQ19NRFBuZFRmVXI5MEJLMmxLRkRtME8yWEVoYnF5MHM1OGV0LWlraGxnZllFRktJc2Nod0NSOEgtNUQyWjUxbw?oc=5",
+    "title": "La profecía fallida de Riquelme sobre el PSG que involucraba a Leo Messi: ahora es objeto de burla en redes - MARCA Usa",
+    "content": "La profecía fallida de Riquelme sobre el PSG que involucraba a Leo Messi: ahora es objeto de burla en redes MARCA Usa",
+    "date": "Sun, 31 May 2026 10:44:35 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQ013YmswSnNoOFhILXRRdjZIMTAxY1dvWllOSkNYSnhncDhWUmw5M09rNFVuQUxHekY1ZkI4dUVjS1Q1RFc1X3B1clJlMXRONE1FeEJDX0E3dXhRaWQ1bTNvWksyNmZu?oc=5",
+    "title": "Injury Update: Leo Messi - Inter Miami CF",
+    "content": "Injury Update: Leo Messi Inter Miami CF",
+    "date": "Mon, 25 May 2026 21:56:40 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qeWVVX3FHUTFUYWNHSFplc3V4RXlIM0hKXzNOQU5ueVhYWnJKeE5iLUlReXFsUTRORHpRREJRTHhqQVN2WFpwSndZVm1wR3V4VXFpaGdDMWp6TEtQOUViTHB0YUg?oc=5",
+    "title": "¿Qué se va a extrañar de Leo Messi? - ESPN Deportes",
+    "content": "¿Qué se va a extrañar de Leo Messi? ESPN Deportes",
+    "date": "Fri, 29 May 2026 19:50:52 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGpla0FuY2Y0M2xWNkJzNWtuSHg4aHFFMWlzNW9waGdUTUlSeVRmakU0cnJDX2gtTDBiY0duS1JBRDc0Q3o2bFd3QWtIZHdhTzdVRUNOWXRtWkJ6UVAzcjNJelhaZGd1Y1NsdzBCU0xqMk1sYXYybnZZeHF0cjdsLS1VWExybVFpb0lHUUlRQ3JjOFlaa0F1Tnc4TFRaN0k?oc=5",
+    "title": "La fecha de regreso de Leo Messi tras su lesión con el Inter Miami - Sports Illustrated",
+    "content": "La fecha de regreso de Leo Messi tras su lesión con el Inter Miami Sports Illustrated",
+    "date": "Mon, 25 May 2026 12:54:15 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWHh6UV9qRjFWeXBHaTR3emFac0VTYjA5UWZSbFRnaloweEJOeENkckI1OUd4STR1YlhNSFJKckV5by0yV3dSVzFRMUdmV3J6LXBDblRLUmpabzI2RXB0dUs4OTNzNlQ1dXY1bGVjaDQ0VWYzTzZRaGJmYlZnanhVXw?oc=5",
+    "title": "El 10 está listo: Leo Messi podrá jugar en el debut ante Argelia - UNANIMO Deportes",
+    "content": "El 10 está listo: Leo Messi podrá jugar en el debut ante Argelia UNANIMO Deportes",
+    "date": "Mon, 01 Jun 2026 16:01:16 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fVnBfSWM3elJpZjFPTmkxemRlbVM2MW1FZ29IR2J1NE5PajVKVWZESmVQczN2NEZQY1REMlZITFJyUm8yYllFV2l1Vk5pMFZIUFpBZU9nQkZDN1dCYjBDeXR3V3RmMW9wV0xV?oc=5",
+    "title": "Parte Médico: Leo Messi - Inter Miami CF",
+    "content": "Parte Médico: Leo Messi Inter Miami CF",
+    "date": "Mon, 25 May 2026 21:56:02 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWpKNHJsMzVDazJMdzk2bXlmOFFZdV96X3ZDcXJwQmQ3YmpYb3NMTS1RTmt3S1UtYjRYMmxPaFUzNGZ5eEU1NXVLOF9qQzliTlRBam5FQnM1Z3pfalpWWWpYTi12UXhaV3JBbVhPZWoxSWhmMjRadGVlQ3RQOE0wLUVGZHVLZC1MMFBVZFpDSS1NLXhHdGJ3LTJqdHVsN3d3ekR0M3U5eGl6WFpxSnZ4ZlJCN04xVkYwZGtaR3p2SjBZUmhhNEwzVHJsTGdDRW9BV2JxMHprRnhLaGZuUUdXVlEzVm54V0Y1VThYNHVIYjHSAYsCQVVfeXFMTzhmVUQxX2ZqRk5kM2ZzSEJDTUtHenhnM2lDaUZSaHZhQ2RjejRnUjY0TkVaemF3dllNWG52dXpEZGg4RGJUQVZidy1uNGRmZFQtbzFaeVRKUElNSW9CWXpyNG1sZFdibHlpOXhEaFFxTGZUN000U1RweHZjNW9FYTZrVnhiNl9HM2ZIU3M3dHF4VEtpSGo3VzVXZmFYYUcxZ3VwMU5hMUZYUkJObThYc2dfNXMyUVk0SzlrZXVXVzZwZXgzMVJ0RG1tRWpwMUx0TjVwOEhXMVB1V2liMnlocnFSV1RNUS1ISVVqbFh5bGp4S0JpeWg3T0p5ZkR5R09tSjNhT0ZGekQ4dzFV?oc=5",
+    "title": "El detalle de la habitación de Messi en el hotel de la selección argentina que causó furor en la previa al Mundial - Infobae",
+    "content": "El detalle de la habitación de Messi en el hotel de la selección argentina que causó furor en la previa al Mundial Infobae",
+    "date": "Mon, 01 Jun 2026 12:14:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT2tidXBoOVFjNTR0YlNkTThhVU1oWjkyNVQ1bEw2Vjg1UUJJMHgyRUU1cWFvd1ZNWmh0ZkhPeTNqOWJPbHhPZFZ5SjJ5WVZobTFtRTluYmdYZ3FRaG16SG5PS1R5Ymxza0c4Q3dmUS1GVzlLcXhHX0Z4MEFyWU5MaVVFNlk0TWZiT1pzQ0F3MHhTOXhEVkNQUU8tMmpvdE5CNkF6dWhocXhiRlJjbTRPZ1AzLURKcF83eGtRakItYUlSdWtmejZEdVJvZ0lQX1dyTE40cEVyU0s2OFByQnp4czJrU0dSS05yLXI2RWZNUDBsQdIBhgJBVV95cUxPU20wRU1MU19ZU0w5WlNCeHdTY2cwbGJrcE5BN0N2S1p6WHR2T1RrQTY3TU43eFhwTzJwazlQeC1GNFJSdmhXWkhvMm0zWTJ6Yk9zSElONUtNRGpIZXlvQ2w2N1NjeDJWb0FVOVFHcjJrVjV3SUwwVmZ6NFBDTzlHUDR5X0JKOEtlMzY5dUtqdUhyTWxLU1dnamRneU5yMEVUdjZIUHQzU0dQLVZvYVhUc3M3M0dNNHF2VVpEQWhkdzVrWWp2dXpRXzNhWVdOT2tGUVM0NF82OFJ5QmdUdDUxUmZXUXFscG9aQVM4dTl2cF9aaGNGZlFpTU1uNFRNMnBZUEdqWlhn?oc=5",
+    "title": "La Selección argentina terminó su primera práctica en Kansas: Lionel Messi hizo un trabajo liviano por precaución - TN",
+    "content": "La Selección argentina terminó su primera práctica en Kansas: Lionel Messi hizo un trabajo liviano por precaución TN",
+    "date": "Mon, 01 Jun 2026 08:53:53 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTEhlVmpXUmZCbzFRTGJFcmxFZnZTT0dzeGMwYjMzZUtOS1YwdXoxcjlNUGJRMnpuNUlZMnRtczdYUmVjZ21MWnNZQW4yS0d6SWtlT1hWWGRvcnQtcGRVS3JBV3dBUDBxRG8zU0tKMlNFTlhZRjdHT1BudjFNSmd1WmVDMGF6WmF3M1dYVWhyRzVyS3g0ZDFqMlZRM042MmZTMm9VenlUOEdXRWtvRnFNb21CcmlYU1JaWFhZaUxlaGtvTjZiSHJvcFp3ZHFIaUUwTjdtdkNtempTYzREdTdfM01yRGNzSXh6N1Q0?oc=5",
+    "title": "Lionel Messi se entrenó con la selección argentina por primera vez en Kansas y planifica los pasos hasta el Mundial - La Nación",
+    "content": "Lionel Messi se entrenó con la selección argentina por primera vez en Kansas y planifica los pasos hasta el Mundial La Nación",
+    "date": "Tue, 02 Jun 2026 02:20:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVZwWnRKZDN4V0NkZ1lkSnpITzlrdTNPTkF4WktMRjM0V0hLb3NvajUtQU9UbEJCUi1SRUhzYVloYmlYS2Rwb2ZwRl9UZ0txWnhMRU9sTTJpZTRNNElsWERKRDZWaTdmOHIwUzF1UDdZRGxlUEMydkxHa190UHFpU0FR0gGHAUFVX3lxTE9NUFpnd3ZvZFp1cXBPb1ZQc0p4UWlXdjAtdVhVZGxDZEZlVElvUm5JM3drZS04bmhJdTdhdWt2YVc4Y1d4ZnlWR0pSX2hlWUpvVndTUTNHLXJLRVBXaG5USlZFX3VqM0RHOXpZZURUYnhOM2RnZVZ4REthTUxleEFwbW5SOGNRbw?oc=5",
+    "title": "'Aún no eres Ronaldinho': el curioso encargo que recibía Messi en sus inicios en el Barça para mantenerlo con los pies en la tierra - MARCA Usa",
+    "content": "'Aún no eres Ronaldinho': el curioso encargo que recibía Messi en sus inicios en el Barça para mantenerlo con los pies en la tierra MARCA Usa",
+    "date": "Mon, 01 Jun 2026 19:39:18 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDNlV3pUN09xNFlnMFduS1BnQTBKZmpsQno5MW1JbXh5TXN5eTBmM0c4X3FhX3B4N044YThNc3ZsUjlXOVA0NjczTDNjbEJyRElpaGo4NmFYcFlEcFRjVjFzNGVaZEpPWlR0LUVsVHR3bE96eEpnV0t4dk1oTk5TcWRDZ19mN2FjUF9faEFSQ3FjU1dac25V?oc=5",
+    "title": "El nutricionista de Messi: \"Un futbolista me pidió aguacate porque otro había marcado tres goles\" - El Confidencial",
+    "content": "El nutricionista de Messi: \"Un futbolista me pidió aguacate porque otro había marcado tres goles\" El Confidencial",
+    "date": "Tue, 02 Jun 2026 03:00:00 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQktuNVZhYVR2Z2lDZU8tM0F0dW9ULVRwYkxPMmJHVldDc1pUMzdsWTR4enhTVkNxU1d5OUppNUtLSjNReUp2THM1RTUyeFdjTUx5X1VtcFlnU3h6Ykh5TGpoa1V5MzVOUWEwUlI0MnpHZ3FsWjdIQUQxQm1xTUVtbjhmX01EclVhcHpLM29SN2hYTUVWc0J4a2VYOU9ydHloMi1qNGNQSlZRT2Y4eFl1VV9WUklXNzhZRmfSAb8BQVVfeXFMUFpXNWZoaDh2MUR5OFNyWTU0SkRrNkFYX1ZpemVTcWdBWjFGQ1ZFTU92VW1PeUZGbzBVQjJjVGZMd3hjaVlwa3dvdmpwQW5UUkcyazYwd0ZOVzFxQmJXY1A1UFpjVktyTnpGU2V2RVRhWF9mUmo2eDlIdzFKOFg4QTJBU2JyZ19fdTJOdjVBd2NUdXJXZjFwY2tQUGV3YlpGRjkxeDlsTVJtaTN6bGdjR25nWjlscWdKQkdUZkhHV1k?oc=5",
+    "title": "El posteo de Messi en la previa mundialista - Olé",
+    "content": "El posteo de Messi en la previa mundialista Olé",
+    "date": "Sun, 31 May 2026 21:47:21 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ1BaYy04OFliQi1TWm1tWGZsYUhWYU1KengwdFFvSTRpSm5JQW1STDM4MFNJNlJENGVXaTVpY0xmZGt3TS0yMnV6MGU1ZzFFd0xaaVB3dXY2OVNheENkb0ViMm9tWmNzN2tzQ2J1WUhvYlYxc1BORU1MRFVWdHloMDNPajlXbGxGNEpIZjdMVWZBdXM0RlpmMUs3a1o4RFNQS29aYlhrTl90TVlsVXhyZDhCTElGYk1sZ2FNMXJHV2Rvb2hiZjRBb3RXb3RlVk9laER1OGZlUVoxLVJPRXRVMmlSSnbSAeoBQVVfeXFMT1QwQVBweEg0VjVxcVpBVjRQVTE4VU1BU29DMjBBWmhyYUFhQkwxSlRnT3JVb2hueWpRQzVoQjVZQV8tM0w5NjFZRFh4dzVORUJpZFJIRmdBOVVNalFiOVRlSUx4YkE4NDdGMXdTWFIyc2J1S3pZSy1iU3RLUF9pRTlPdmMtdGNrTC03cmpHQmVBbUNTMGFQaE1iOS1NN2dvYVVOMXJONGduNzhUaHQ5QjJNSG82T2c2S3dNU2RjUnc1WTk1eU9za1dOWDZITmlFWGpqSjR1S05jaGV0UFc0MlR1UlJ0QXE5dTNR?oc=5",
+    "title": "Primer entrenamiento de la Selección en Kansas: ¿cómo estuvo el capitán Messi? - Olé",
+    "content": "Primer entrenamiento de la Selección en Kansas: ¿cómo estuvo el capitán Messi? Olé",
+    "date": "Tue, 02 Jun 2026 02:13:28 GMT",
+    "source": "news.google.com",
+    "origin": "web"
+  }
+]

@@ -1,0 +1,115 @@
+\documentclass[runningheads]{llncs}
+
+% Encoding and language support
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\title{Diseño e implementación de un sistema de recuperación de información con arquitectura modular}
+
+\author{Equipo de estudiantes\thanks{Los autores contribuyeron de manera equitativa a este proyecto.}}
+\institute{Universidad\newline \email{contacto@example.com}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Este documento describe el diseño e implementación de un sistema completo de recuperación de información (SRI) desarrollado como proyecto integrador para el curso de Sistemas de Recuperación de Información.  El sistema integra un módulo de adquisición de datos, un índice basado en TF–IDF y Latent Semantic Indexing, un modelo recuperador, una base de datos vectorial, un generador de respuestas tipo RAG, un mecanismo de posicionamiento y una interfaz de usuario que evoluciona de línea de comandos a una interfaz web.  Además, se incorporan módulos opcionales de expansión de consultas y retroalimentación, así como un módulo de evaluación con métricas como precisión y NDCG.  Se seleccionó el dominio de noticias digitales y se justifica la elección de un modelo de semántica latente como técnica de recuperación no básica.  Se documentan las decisiones de diseño, los algoritmos implementados y las extensiones realizadas para alcanzar el último corte del proyecto.
+ \medskip
+ Adicionalmente, se implementó un mecanismo de búsqueda web basado en feeds RSS para ampliar el corpus cuando las consultas no están bien cubiertas.
+\end{abstract}
+
+\section{Introducción}
+El objetivo del proyecto es diseñar e implementar un SRI que integre de forma coherente los contenidos teóricos y prácticos del curso.  La motivación principal es desarrollar un sistema capaz de procesar documentos del dominio de \emph{noticias y periodismo digital}, indexarlos de manera eficiente y permitir al usuario recuperar información relevante mediante consultas en lenguaje natural.  Para enriquecer las respuestas se integra un componente de generación a partir de información recuperada, emulando el paradigma de \emph{Retrieval–Augmented Generation} (RAG).
+
+\section{Domino y modelo de recuperación}
+Se seleccionó el dominio de noticias digitales por su relevancia y la disponibilidad de fuentes diversas y actualizadas.  Este dominio permite explorar desafíos como la actualización continua del corpus, la diversidad de tópicos y la necesidad de posicionar información reciente.  Para el componente recuperador se eligió el modelo de \emph{Semántica Latente} (Latent Semantic Indexing, LSI) como modelo no básico, fundamentando su capacidad para capturar relaciones subyacentes entre términos y documentos más allá de la coincidencia exacta de palabras\cite{deerwester1990indexing}.  LSI se implementa mediante una reducción de dimensionalidad sobre la matriz TF–IDF usando la descomposición de valores singulares truncada.
+
+\section{Arquitectura del sistema}
+El sistema sigue una arquitectura modular conforme a las directrices del proyecto.  La figura~\ref{fig:arquitectura} esquematiza los componentes principales y sus interacciones.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\textwidth]{placeholder_light_gray_block.png}
+  \caption{Arquitectura general del sistema integrador de recuperación de información.}
+  \label{fig:arquitectura}
+\end{figure}
+
+\subsection{Módulo de adquisición de datos}
+Se implementó un \emph{crawler} básico que recibe una lista de URL semilla, descarga el contenido HTML respetando un retardo configurable y extrae el texto principal mediante el análisis de las etiquetas \texttt{<p>}.  Para un sistema real se deberán incorporar políticas de \texttt{robots.txt}, gestión de profundidad y filtrado de enlaces.  El crawler produce documentos con campos de identificador, título y contenido.
+
+\subsection{Módulo de indexación}
+Los documentos adquiridos se procesan para construir una matriz TF–IDF utilizando la biblioteca scikit--learn.  A continuación se aplica una reducción de dimensionalidad con \emph{Truncated SVD} para obtener representaciones en el espacio semántico latente.  Este índice permite calcular similitudes coseno entre consultas y documentos de manera eficiente.
+
+\subsection{Módulo recuperador y base de datos vectorial}
+El recuperador transforma la consulta del usuario al espacio LSI y calcula la similitud coseno con los documentos indexados.  Se implementó un módulo de base de datos vectorial en memoria basado en \emph{NearestNeighbors} de scikit--learn, el cual ofrece búsqueda por similitud y facilita la actualización dinámica del corpus.
+
+\subsection{Módulo RAG y posicionamiento}
+Para enriquecer las respuestas se incluye un módulo RAG que, dado el conjunto de documentos más relevantes, extrae fragmentos significativos (las primeras oraciones de cada documento) y los concatena para formar una respuesta sintetizada.  Aunque en esta fase no se integra un modelo generativo de lenguaje, la arquitectura está preparada para sustituir este componente por un LLM en cortes posteriores.  El posicionamiento de resultados se realiza inicialmente ordenando por similitud, dejando abierta la incorporación de factores como recencia o popularidad.
+
+\subsection{Interfaz de usuario}
+Se desarrolló una interfaz de línea de comandos que permite al usuario ejecutar tres operaciones básicas: (1)\ crawlear un conjunto de URLs y almacenar el corpus, (2)\ construir el índice y procesar consultas, y (3)\ generar respuestas enriquecidas mediante el módulo RAG.  Para cumplir los requisitos del corte final se implementó además una \emph{interfaz web} minimalista que permite al usuario introducir consultas en lenguaje natural a través de un navegador.  La interfaz web utiliza \texttt{fetch} para enviar solicitudes al servidor, que procesa la consulta, aplica expansión mediante retroalimentación pseudo--relevante, recupera los documentos más relevantes y devuelve un JSON con la lista de resultados y una respuesta sintetizada.  Los resultados se presentan con atención al posicionamiento: se ordenan por similitud y se muestran los títulos y puntuaciones, mientras que la respuesta RAG se visualiza en un recuadro aparte.  La figura~\ref{fig:ui} ilustra un ejemplo de la interfaz.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\textwidth]{placeholder_light_gray_block.png}
+  \caption{Ejemplo de la interfaz web implementada para el corte final.  La consulta se introduce en la barra superior y los resultados se muestran listados con su orden de relevancia y una respuesta sintetizada generada mediante RAG.}
+  \label{fig:ui}
+\end{figure}
+
+\section{Módulos opcionales y evaluación}
+
+Con el fin de obtener una valoración superior (4 o 5) se implementaron dos módulos opcionales: (1) la expansión de consultas con retroalimentación y (2) la evaluación sistemática del sistema.
+
+\subsection{Expansión de consultas y retroalimentación}
+Se implementó un mecanismo de retroalimentación pseudo--relevante basado en el algoritmo de Rocchio.  Tras la primera fase de recuperación se asume que los documentos con mayor similitud son relevantes.  Se calcula el vector medio de estos documentos en el espacio TF--IDF y se combina con el vector de la consulta inicial para generar una consulta expandida.  Se seleccionan los términos con mayor peso que no estaban en la consulta original y se reejecuta la búsqueda con la consulta ampliada.  Este procedimiento mejora la cobertura y la pertinencia de los resultados, reduciendo la necesidad de que el usuario refiné manualmente sus preguntas.
+
+\subsection{Evaluación del sistema}
+Para cuantificar el rendimiento se implementó un módulo de evaluación que calcula métricas estándar de recuperación: Precisión@k, Recall@k, F1@k, Mean Reciprocal Rank (MRR) y Normalized Discounted Cumulative Gain (NDCG).  Se definió un conjunto de consultas de prueba con sus documentos relevantes y se compararon los resultados con y sin expansión de consultas.  Los experimentos mostraron una mejora en la precisión media y en NDCG tras aplicar la expansión, lo cual respalda la utilidad del módulo de retroalimentación.  El código de evaluación permite reproducir los experimentos y ajustar el parámetro de corte \emph{k}.
+
+\subsection{Búsqueda web y actualización dinámica}
+\label{sec:websearch}
+
+Para cubrir el requisito de búsqueda web, el sistema incorpora una
+rutina que monitorea la similitud de los resultados.  Cuando la
+similitud máxima cae por debajo de un umbral predefinido (indicando
+que los documentos locales no cubren la consulta), se activa un módulo
+de \emph{búsqueda web real}.  Este módulo consulta varias fuentes RSS
+públicas (BBC Technology, New York Times Technology, \emph{Wired}
+y noticias del MIT) mediante la biblioteca \texttt{feedparser}.  De
+cada entrada del feed se extraen el título, el enlace, un resumen y
+la fecha de publicación.  Antes de descargar la página completa se
+verifica el archivo \texttt{robots.txt} del dominio para asegurar que
+el rastreo está permitido.  Si la descarga está autorizada, se
+obtiene el HTML del artículo con \texttt{requests} y se extraen los
+párrafos mediante \texttt{BeautifulSoup}.  A continuación se
+calcula una puntuación heurística basada en el número de términos de
+la consulta presentes en el título y el contenido del artículo.  Los
+artículos con mayor puntuación se seleccionan y se proyectan al
+espacio semántico usando el mismo vectorizador TF–IDF y la SVD ya
+entrenados.  Estos nuevos documentos se añaden temporalmente al
+\emph{corpus} en memoria, se reconstruye el índice TF--IDF/LSI y se
+vuelve a ejecutar la búsqueda sobre el corpus ampliado.  Para evitar
+que documentos claramente relacionados queden con puntuación cero en
+corpus pequeños, el ranking combina la similitud semántica LSI con un
+puntaje léxico basado en el solapamiento de términos entre consulta,
+título y contenido.  La detección de consultas mal cubiertas y la
+ampliación automática del corpus forman parte de la demostración
+grabada en vídeo.  En caso de que ninguna fuente RSS esté disponible
+durante la ejecución, se dispone de un respaldo local que contiene
+artículos genéricos para que la demostración no se detenga.
+
+\section{Conclusiones y trabajo futuro}
+El sistema implementado constituye un prototipo completo de SRI que integra adquisición, indexación, recuperación, generación de respuestas y módulos opcionales de expansión, búsqueda web basada en RSS y evaluación.  La selección del modelo de semántica latente ha demostrado ser adecuada para capturar relaciones conceptuales en el dominio de noticias.  Como trabajos futuros se propone: (1)\ ampliar la lista de fuentes y conectar el módulo de búsqueda web a servicios comerciales como Google o Bing, manteniendo el cumplimiento de las políticas de uso; (2)\ refinar las técnicas de retroalimentación de relevancia y expansión de consultas, posiblemente involucrando al usuario en la selección de documentos relevantes; (3)\ integrar un modelo generativo de lenguaje avanzado (LLM) para respuestas más naturales y profundas; (4)\ extender la interfaz visual con capacidades de navegación y filtros y (5)\ implementar un sistema de recomendación de contenido basado en el perfil del usuario y en el historial de búsquedas.  Durante la evaluación se utilizaron métricas de precisión, recall, F1, NDCG y MRR; los resultados muestran un desempeño aceptable que mejora tras la expansión de consultas y la incorporación de documentos recuperados por el módulo de búsqueda web cuando la base local era insuficiente.  Se dispone de scripts que permiten calcular estas métricas y de un conjunto de consultas de prueba con sus relevancias asociadas para reproducir la evaluación.
+
+\begin{thebibliography}{1}
+
+\bibitem{deerwester1990indexing}
+Deerwester, S., Dumais, S.T., Furnas, G.W., Landauer, T.K., Harshman, R.: Indexing by latent semantic analysis. Journal of the American Society for Information Science \textbf{41}(6), 391–407 (1990)
+
+\end{thebibliography}
+
+\end{document}

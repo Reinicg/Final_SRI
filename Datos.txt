@@ -1,0 +1,12 @@
+
+# Url proyecto
+https://github.com/Reinicg/Final_SRI.git
+
+# Integrantes (Nombre completo, Grupo, Carrera)
+Reinaldo Andrés Cánovas Gamón - 411 - Ciencia de Datos
+
+# Definición del sistema
+D: Conjunto de documentos de noticias digitales obtenidos por el crawler y por la búsqueda web basada en fuentes RSS.  Cada elemento es un diccionario con claves: id, título, fecha, popularidad (si se conoce) y contenido textual.
+Q: Conjunto de consultas en lenguaje natural formuladas por los usuarios a través de la interfaz (línea de comandos o interfaz web).
+F: Función de asignación de puntuaciones de similitud que proyecta las consultas y documentos al espacio TF–IDF/LSI, calcula la similitud coseno y la ajusta mediante factores de recencia y popularidad.  Incluye un mecanismo de expansión de consultas basado en retroalimentación pseudo‑relevante y activa una búsqueda web real (feeds RSS) cuando la similitud máxima es baja.
+R: Lista ordenada de documentos relevantes producida por F, acompañada de una respuesta sintetizada generada a partir de los fragmentos más informativos (RAG) y de los metadatos necesarios para la interfaz.
